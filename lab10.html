@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 10: Profile Card</title>
+
+    <style>
+        /* --- 1. Body and Centering Styles ---
+         [span_0](start_span)[Requirement 2: Center the card on the page][span_0](end_span)
+        */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e9e9e9; /* Light gray background to see the card */
+            color: #333;
+            margin: 0;
+            
+            /* Use Flexbox to center the card */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh; /* Ensures vertical centering */
+        }
+
+        /* --- 2. Profile Card Styles (The Box Model) --- 
+        */
+        .profile-card {
+            [span_1](start_span)/* [Requirement 2: Control the card's size][span_1](end_span) */
+            width: 320px;
+            
+            [span_2](start_span)/* [Requirement 3: Background color][span_2](end_span) */
+            background-color: #ffffff;
+            
+            [span_3](start_span)/* [Requirement 2: Border and rounded corners][span_3](end_span) */
+            border: 1px solid #cccccc;
+            border-radius: 10px; /* Rounded corners */
+            
+            /* Core Box Model: Padding (space INSIDE the border) */
+            padding: 25px;
+            
+            /* Core Box Model: Margin (space OUTSIDE the border) */
+            margin: 20px;
+            
+            /* Optional: Adds a nice shadow for depth */
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        /* --- 3. Card Content Styles --- 
+        */
+        .profile-pic {
+            display: block; 
+            width: 100px;
+            height: 100px;
+            margin: 0 auto 15px; /* Centers the image */
+            border-radius: 50%; /* Makes the image circular */
+        }
+
+        .user-name {
+            text-align: center;
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+
+        .description {
+            text-align: center;
+            font-size: 0.9em;
+            color: #555; [span_4](start_span)/* [Requirement 3: Readable contrast][span_4](end_span) */
+            margin-bottom: 20px;
+        }
+
+        .details-list {
+            list-style-type: none; /* Removes bullets */
+            padding: 0;
+            margin: 20px 0;
+            font-size: 0.9em;
+        }
+
+        .details-list li {
+            margin-bottom: 8px;
+        }
+
+        /* --- 4. Button Styles --- 
+         [span_5](start_span)[Requirement 4: Style the button][span_5](end_span)
+        */
+        .profile-button {
+            display: block;
+            width: 100%;
+            
+            [span_6](start_span)/* [Requirement 4: Padding and border][span_6](end_span) */
+            padding: 12px;
+            border: 1px solid #007bff;
+            
+            background-color: #007bff;
+            color: white;
+            font-size: 1em;
+            font-weight: bold;
+            border-radius: 5px;
+            cursor: pointer;
+            
+            /* Added for smooth hover effect */
+            transition: background-color 0.3s ease;
+        }
+
+        [span_7](start_span)/* [Requirement 4: Hover effects][span_7](end_span) */
+        .profile-button:hover {
+            background-color: #0056b3;
+            border-color: #004a99;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-card">
+        
+        <img class="profile-pic" src="C:\Users\Administrator\Downloads/profile-pic.jpeg" alt="Profile picture">
+        <h2 class="user-name">Abhay Kumar</h2>
+        <p class="description">Frontend Developer & UI/UX enthusiast passionate about creating accessible web experiences.</p>
+        
+        <ul classs="details-list">
+            <li><strong>Location:</strong> NEW DELHI,INDIA</li>
+            <li><strong>Profession:</strong> Web Developer</li>
+        </ul>
+        
+        <button class="profile-button">View Profile</button>
+        
+    </div>
+
+</body>
+</html>

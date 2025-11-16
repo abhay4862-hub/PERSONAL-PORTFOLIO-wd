@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Class Timetable</title>
+    <style>
+        /* This applies styling to the whole page */
+        body {
+            font-family: Arial, sans-serif; /* Sets a common, easy-to-read font                       */
+            padding: 20px; /* Adds some space around the content */
+        }
+        /* This styles the table */
+        table {
+            width: 100%; /* Makes the table take the full width of the screen */
+            border-collapse: collapse; /* Merges the borders of the cells for a cleaner look */
+            margin-top: 20px; /* Adds space above the tables */
+        }
+        /* This styles all table header (th) and data (td) cells */
+        th, td {
+            border: 1px solid rgb(0, 0, 0); /* Adds a thin brow border to each cell */
+            padding: 8px; /* Adds space inside each cell */
+            text-align: center; /* Centers the text inside the cells */
+        }
+        /* This styles only the table header cells */
+        th {
+            background-color: #90EE90; /* Gives the header a light green background */
+        }
+        /* This styles the main heading of the page */
+        h1, p {
+            text-align: center; /* Centers the main titles */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>DELHI TECHNOLOGICAL UNIVERSITY</h1>
+        <p>CENTRAL TIME TABLE</p>
+        <p>B. TECH, I SEMESTER</p>
+        <p>
+            <strong>BRANCH:</strong> COMPUTER SCIENCE & ENGINEERING (SEC-1/A01)
+            <br>
+            <strong>ROOM NO:</strong> PB-GF4, SPS6
+        </p>
+    </header>
+
+    <!-- Main Timetable for Classes -->
+    <h2>Weekly Class Schedule</h2>
+    <table>
+        <!-- Table Head: Contains the column titles -->
+        <thead>
+            <tr>
+                <th>Day/Time</th>
+                <th>8-9</th>
+                <th>9-10</th>
+                <th>10-11</th>
+                <th>11-12</th>
+                <th>12-1</th>
+                <th>1-2</th>
+                <th>2-3</th>
+                <th>3-4</th>
+                <th>4-5</th>
+                <th>5-6</th>
+            </tr>
+        </thead>
+        <!-- Table Body: Contains the main data rows -->
+        <tbody>
+            <!-- Monday Row -->
+            <tr>
+                <td><strong>MON</strong></td>
+                <td></td>
+                <td colspan="2">ME 105 (L)<br>PB-GF4</td>
+                <td>AM 101 (L)<br>PB-GF4</td>
+                <td>AM 101 G1(T)<br>PB-GF4</td>
+                <td>AM 101 G2(T)<br>PB-GF4</td>
+                <td>SEC-1 (CS-103)<br>SPS6</td>
+                <td></td>
+                <!-- colspan="2" makes this cell span across two columns -->
+                <td colspan="2">SEC-1 Lab (CS-103)<br>[Prog. Lab]</td>
+            </tr>
+            <!-- Tuesday Row -->
+            <tr>
+                <td><strong>TUE</strong></td>
+                <td colspan="2">AEC/VAC</td>
+                <td colspan="2">CO 101(L)<br>PB-GF4</td>
+                <td></td>
+                <td></td>
+                <td colspan="2">EC 101(L)<br>PB-GF4</td>
+                <td></td>
+                <td></td>
+            </tr>
+            <!-- Wednesday Row -->
+            <tr>
+                <td><strong>WED</strong></td>
+                <td></td>
+                <td></td>
+                <td colspan="2">ME 105(P) LAB</td>
+                <td>ME 105(L)<br>PB-GF4</td>
+                <td></td>
+                <td colspan="2">CO 101(P) LAB</td>
+                <td colspan="2">Zero Hour<br>(No Classes)</td>
+            </tr>
+            <!-- Thursday Row -->
+            <tr>
+                <td><strong>THU</strong></td>
+                <td colspan="2"></td>
+                <td>EC 101(L) PB-GF4</td>
+                <td>CO 101(L)<br>PB-GF4</td>
+                <td colspan="2">EC 101(P) LAB</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>               
+            </tr>
+            <!-- Friday Row -->
+            <tr>
+                <td><strong>FRI</strong></td>
+                <td colspan="2">AM 101(L)<br>PB-GF4</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- Subject Details Table -->
+    <h2>Subject and Faculty Details</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Subject Code</th>
+                <th>Subject Name</th>
+                <th>L</th>
+                <th>T</th>
+                <th>P</th>
+                <th>Faculty</th>
+                <th>Email ID</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>AM 101</td>
+                <td>MATHEMATICS-I</td>
+                <td>3</td>
+                <td>1</td>
+                <td>0</td>
+                <td>Kanica Goel (L+T(G1)), Vineet (T(G2))</td>
+                <td>Kanica.dtu2016@gmail.com, vineetsrivastav21@gmail.com</td>
+            </tr>
+            <tr>
+                <td>CO 101</td>
+                <td>PROGRAMMING FUNDAMENTALS</td>
+                <td>3</td>
+                <td>0</td>
+                <td>2</td>
+                <td>Rahul Kumar</td>
+                <td>rahulkumar@dtu.ac.in</td>
+            </tr>
+            <tr>
+                <td>EC 101</td>
+                <td>BASIC ELECTRONICS & COMMUNICATION ENGINEERING</td>
+                <td>3</td>
+                <td>0</td>
+                <td>2</td>
+                <td>Lavi Tanwar</td>
+                <td>-</td>
+            </tr>
+            <tr>
+                <td>ME 105</td>
+                <td>COMPUTER AIDED ENGINEERING GRAPHICS-2</td>
+                <td>3</td>
+                <td>0</td>
+                <td>2</td>
+                <td>Varsha Pathak</td>
+                <td>varshapathak222@gmail.com</td>
+            </tr>
+            <tr>
+                <td>SEC-1 (CS-103)</td>
+                <td>WEB DESIGNING</td>
+                <td>1</td>
+                <td>0</td>
+                <td>2</td>
+                <td>Moirangthen Biken Singh</td>
+                <td>moirangthenbikensingh@dtu.ac.in</td>
+            </tr>
+            <tr>
+                <td>AEC 18</td>
+                <td>SPOKEN SKILLS IN ENGLISH</td>
+                <td>2</td>
+                <td>0</td>
+                <td>0</td>
+                <td>Shreeya Malhotra</td>
+                <td>-</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>

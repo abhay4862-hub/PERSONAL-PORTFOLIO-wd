@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 11 - CSS Positioning & Floats</title>
+    
+    <style>
+        /* Basic body styling */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            /* Add padding to prevent fixed nav/footer from hiding content */
+            padding-top: 60px;
+            padding-bottom: 60px;
+        }
+
+        .main-container {
+            max-width: 900px;
+            margin: 20px auto; /* Center the main content */
+            padding: 10px;
+        }
+
+        h2 {
+            border-bottom: 2px solid #333;
+            padding-bottom: 5px;
+        }
+
+        /* Base style for all demo boxes */
+        .box {
+            padding: 15px;
+            margin-bottom: 15px;
+            border: 2px solid #000; [span_0](start_span)/*[span_0](end_span) */
+            background-color: #f0f0f0; [span_1](start_span)/*[span_1](end_span) */
+        }
+
+        [span_2](start_span)/* --- Instruction 3: Fixed Nav and Footer[span_2](end_span) --- */
+        .navbar {
+            position: fixed; [span_3](start_span)/*[span_3](end_span) */
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: #333; [span_4](start_span)/*[span_4](end_span) */
+            color: white;
+            padding: 15px;
+            text-align: center;
+            z-index: 100;
+            border-bottom: 3px solid #555; [span_5](start_span)/*[span_5](end_span) */
+        }
+
+        .footer {
+            position: fixed; [span_6](start_span)/*[span_6](end_span) */
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background-color: #333; [span_7](start_span)/*[span_7](end_span) */
+            color: white;
+            padding: 15px;
+            text-align: center;
+            z-index: 100;
+            border-top: 3px solid #555; [span_8](start_span)/*[span_8](end_span) */
+        }
+
+        [span_9](start_span)/* --- Instruction 1: Positioning Types[span_9](end_span) --- */
+
+        /* 1. Static */
+        .static {
+            position: static; [span_10](start_span)/*[span_10](end_span) */
+            background-color: #e0e0e0; [span_11](start_span)/*[span_11](end_span) */
+            border-color: #aaa; [span_12](start_span)/*[span_12](end_span) */
+        }
+
+        /* 2. Relative */
+        .relative {
+            position: relative; [span_13](start_span)/*[span_13](end_span) */
+            top: 30px;
+            left: 30px;
+            background-color: #add8e6; [span_14](start_span)/*[span_14](end_span) */
+            border-color: #00008b; [span_15](start_span)/*[span_15](end_span) */
+        }
+
+        /* 3. Absolute (needs a relative parent) */
+        .relative-parent {
+            position: relative; /* Context for absolute positioning */
+            height: 150px;
+            background-color: #fAfafa; [span_16](start_span)/*[span_16](end_span) */
+            border: 2px dashed #ccc; [span_17](start_span)/*[span_17](end_span) */
+            padding: 10px;
+            margin-bottom: 15px;
+        }
+        .absolute {
+            position: absolute; [span_18](start_span)/*[span_18](end_span) */
+            top: 20px;
+            right: 20px;
+            width: 150px;
+            background-color: #ffcccb; [span_19](start_span)/*[span_19](end_span) */
+            border-color: #8b0000; [span_20](start_span)/*[span_20](end_span) */
+        }
+
+        [span_21](start_span)/* 4. Fixed (Handled by .navbar and .footer)[span_21](end_span) */
+
+        /* 5. Sticky */
+        .sticky {
+            position: sticky; [span_22](start_span)/*[span_22](end_span) */
+            /* Sticks 65px from the top (to go just under the 60px nav) */
+            top: 65px; 
+            background-color: #lightgreen; [span_23](start_span)/*[span_23](end_span) */
+            border-color: #006400; [span_24](start_span)/*[span_24](end_span) */
+            z-index: 50;
+        }
+
+        [span_25](start_span)/* --- Instruction 2: Float Property[span_25](end_span) --- */
+        .float-container {
+            border: 2px solid #00008b; [span_26](start_span)/*[span_26](end_span) */
+            background-color: #f0f8ff; [span_27](start_span)/*[span_27](end_span) */
+            padding: 10px;
+            /* This 'clearfix' stops the parent from collapsing */
+            overflow: auto; 
+        }
+
+        .float-box {
+            float: left; [span_28](start_span)/*[span_28](end_span) */
+            width: 30%; /* Three boxes, with space between */
+            margin: 1.66%;
+            height: 100px;
+            background-color: #ffffcc; [span_29](start_span)/*[span_29](end_span) */
+            border: 1px solid #aaa; [span_30](start_span)/*[span_30](end_span) */
+            text-align: center;
+            line-height: 100px;
+        }
+
+        /* Extra content to make the page scrollable */
+        .scroll-content {
+            height: 1000px;
+            background-color: #f9f9f9; [span_31](start_span)/*[span_31](end_span) */
+            padding: 20px;
+            margin-top: 20px;
+            border: 1px dashed #ccc; [span_32](start_span)/*[span_32](end_span) */
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        Fixed Navigation Bar
+    </nav>
+
+    <div class="main-container">
+
+        <h2>Demonstrating CSS Positioning</h2>
+
+        <div class="box static">
+            <strong>Static:</strong> This is the default position.
+        </div>
+
+        <div class="box relative">
+            <strong>Relative:</strong> Positioned 30px down and 30px right from its normal (static) spot.
+        </div>
+
+        <div class="relative-parent">
+            <strong>Relative Parent:</strong> This box creates a positioning context.
+            <div class="box absolute">
+                <strong>Absolute:</strong> Positioned 20px from the top and 20px from the right of its parent.
+            </div>
+        </div>
+
+        <div class="box sticky">
+            <strong>Sticky:</strong> This box will "stick" to the top of the viewport (under the nav) when you scroll past it.
+        </div>
+
+        <h2>Demonstrating Floats</h2>
+        <div class="float-container">
+            <div class="float-box">Box 1</div>
+            <div class="float-box">Box 2</div>
+            <div class="float-box">Box 3</div>
+        </div>
+        
+        <div class="scroll-content">
+            <p>Scroll down to see the effects...</p>
+        </div>
+
+    </div>
+
+    <footer class="footer">
+        Fixed Footer
+    </footer>
+
+</body>
+</html>

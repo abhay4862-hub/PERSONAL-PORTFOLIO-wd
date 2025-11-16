@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>List Demonstration</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 30px;
+      background: #f8f9fa;
+    }
+    h2 {
+      color: #333;
+      margin-top: 40px;
+      border-bottom: 2px solid #ccc;
+      padding-bottom: 5px;
+    }
+    ul.grocery {
+      list-style-type: square;
+      background: #fff;
+      padding: 15px;
+      border-radius: 8px;
+      width: 300px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    ol.recipe {
+      list-style-type: decimal;
+      background: #fff;
+      padding: 15px;
+      border-radius: 8px;
+      width: 400px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    ul.languages {
+      list-style-type: disc;
+      margin-left: 20px;
+    }
+    ul.languages ul {
+      list-style-type: circle;
+      margin-left: 20px;
+    }
+    ul.languages ul ul {
+      list-style-type: square;
+      margin-left: 20px;
+    }
+    dl {
+      background: #fff;
+      padding: 15px;
+      border-radius: 8px;
+      width: 400px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    dt {
+      font-weight: bold;
+      color: #0056b3;
+      margin-top: 10px;
+    }
+    dd {
+      margin-left: 20px;
+      margin-bottom: 10px;
+    }
+    /* Custom bullet using image */
+    ul.custom-bullet {
+      list-style-image: url('https://cdn-icons-png.flaticon.com/512/711/711284.png');
+      background: #fff;
+      padding: 15px;
+      border-radius: 8px;
+      width: 300px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Demonstration of Lists in HTML</h1>
+
+  <!-- Unordered List -->
+  <h2>1. Grocery Shopping List (Unordered List)</h2>
+  <ul class="grocery">
+    <li>Milk</li>
+    <li>Bread</li>
+    <li>Eggs</li>
+    <li>Butter</li>
+    <li>Cheese</li>
+    <li>Vegetables</li>
+  </ul>
+
+  <!-- Ordered List -->
+  <h2>2. Recipe for Making Tea (Ordered List)</h2>
+  <ol class="recipe">
+    <li>Boil one cup of water.</li>
+    <li>Add one teaspoon of tea leaves.</li>
+    <li>Let it simmer for 2-3 minutes.</li>
+    <li>Add sugar as per taste.</li>
+    <li>Add milk and boil again.</li>
+    <li>Strain the tea into a cup and serve hot.</li>
+  </ol>
+
+  <!-- Nested List -->
+  <h2>3. Computer Languages (Nested List)</h2>
+  <ul class="languages">
+    <li>Programming Languages
+      <ul>
+        <li>High-Level
+          <ul>
+            <li>Python</li>
+            <li>Java</li>
+            <li>C#</li>
+          </ul>
+        </li>
+        <li>Low-Level
+          <ul>
+            <li>Assembly</li>
+            <li>Machine Language</li>
+          </ul>
+        </li>
+      </ul>
+    </li>
+    <li>Scripting Languages
+      <ul>
+        <li>JavaScript</li>
+        <li>PHP</li>
+        <li>Ruby</li>
+      </ul>
+    </li>
+  </ul>
+
+  <!-- Definition List -->
+  <h2>4. Web-Related Terms (Definition List)</h2>
+  <dl>
+    <dt>HTML</dt>
+    <dd>HyperText Markup Language, the standard language for creating web pages.</dd>
+
+    <dt>CSS</dt>
+    <dd>Cascading Style Sheets, used to style and design the layout of web pages.</dd>
+
+    <dt>JavaScript</dt>
+    <dd>A programming language that enables interactive features on websites.</dd>
+  </dl>
+
+  <!-- Custom Bullet -->
+  <h2>5. Custom Bullet Image List</h2>
+  <ul class="custom-bullet">
+    <li>Facebook</li>
+    <li>Twitter</li>
+    <li>Instagram</li>
+    <li>LinkedIn</li>
+  </ul>
+
+</body>
+</html>
